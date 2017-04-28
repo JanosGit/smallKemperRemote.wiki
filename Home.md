@@ -4,3 +4,5 @@ At the moment it does nothing more than that, but I plan adding some functionali
 
 [[images/Front.jpg]]
 [[images/Back.jpg]]
+[[images/Inside.jpg]]
+[[images/uC.jpg]]
